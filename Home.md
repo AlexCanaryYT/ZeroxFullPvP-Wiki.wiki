@@ -20,6 +20,7 @@ Guía en español para jugadores, rangos y administración. Esta documentación 
 
 ## Configuración y diagnóstico
 
+- [[Placeholders|Placeholders del FullPvP]] — estadísticas, clanes, minas, eventos y tops.
 - [[Scoreboard-y-Placeholders|Scoreboard y placeholders]] · [[Placeholders-de-Leaderboards|Placeholders de leaderboards]]
 - [[Configuracion|Archivos de configuración]] · [[Permisos|Permisos por grupos]] · [[Solucion-de-Problemas|Solución de problemas]]
 

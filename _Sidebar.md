@@ -18,6 +18,7 @@
   - [[Eventos-Globales|Eventos globales]]
   - [[Configuracion|Configuración]]
 - **Referencia**
+  - [[Placeholders|Placeholders del FullPvP]]
   - [[Scoreboard-y-Placeholders|Scoreboard y placeholders]]
   - [[Placeholders-de-Leaderboards|Leaderboards]]
   - [[Solucion-de-Problemas|Solución de problemas]]

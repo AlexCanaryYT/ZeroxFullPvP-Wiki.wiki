@@ -4,7 +4,7 @@ Las dos scoreboards (normal y durante KOTH) se configuran en `scoreboard` de `co
 
 Los nametags se editan con `nametags.prefix`, `suffix`, `belowname` y opciones de visualización: altura, rango, billboard, sombra, transparencia y see-through. La línea admite `<health>`, `<level>`, `<kills>`, `<deaths>`, `<clan>`, `<player>` y placeholders de PlaceholderAPI. `%luckperms_prefix%` requiere LuckPerms; si el plugin no está instalado, usa otro texto o deja el valor vacío.
 
-Placeholders del FullPvP usan principalmente `%zeroxfullpvp_...%`; las posiciones personales de leaderboards usan `%zeroxleaderboards_...%`. Ejemplos de top:
+Placeholders del FullPvP usan principalmente `%zeroxfullpvp_...%`; las posiciones personales de leaderboards usan `%zeroxleaderboards_...%`. Consulta el [[Placeholders|apartado general de placeholders]] para la referencia completa y esta página para la configuración de scoreboard y nametags. Ejemplos de top:
 
 | Dato | Clan/nombre | Valor |
 | --- | --- | --- |
