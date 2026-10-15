@@ -4,7 +4,7 @@ El nombre identifica al clan; no se usa tag separado. La longitud del nombre est
 
 `/clan` abre la GUI; desde ella se gestionan miembros, orden de estadísticas, rangos, nombre, chat y disolución confirmada. `/clan chat` cambia al canal de clan; `/clan chatally` al canal de aliados. Si un canal está activo, los mensajes escritos se envían a ese canal, no al chat público. `/gc` permite enviar mensajes al chat de clan con su alias.
 
-Comandos útiles: `/clan create`, `invite`, `join`, `kick`, `name`, `ally`, `setlider`, `stats`, `show`, `help`. La guía completa de estadísticas, placeholders y operaciones de staff está en [[Gestion-de-Clanes|Guía de gestión de clanes]].
+Comandos útiles: `/clan create`, `invite`, `join`, `kick`, `name`, `ally`, `setlider`, `stats`, `show`, `help`. La guía completa de estadísticas, placeholders y operaciones de staff está en [Guía de gestión de clanes](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Gestion-de-Clanes).
 
 Placeholders frecuentes:
 

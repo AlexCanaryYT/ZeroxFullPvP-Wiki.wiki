@@ -1,31 +1,31 @@
 ## ZeroxFullPvP
 
 - **Inicio**
-  - [[Home]]
+  - [Home](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Home)
 - **Guía de jugador**
-  - [[Primeros-Pasos|Primeros pasos]]
-  - [[Estadisticas-y-Economia|Estadísticas y economía]]
-  - [[Combate-y-Regiones|Combate y regiones]]
-  - [[Kits-Creadores-y-Habilidades|Kits y habilidades]]
-  - [[Encantamientos-Custom|Encantamientos]]
-  - [[Clanes|Clanes]]
-  - [[AH-Coinflip-y-Bounties|AH, Coinflip y Bounties]]
-  - [[AFK-Cofres-y-Launchpads|AFK, cofres y launchpads]]
+  - [Primeros pasos](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Primeros-Pasos)
+  - [Estadísticas y economía](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Estadisticas-y-Economia)
+  - [Combate y regiones](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Combate-y-Regiones)
+  - [Kits y habilidades](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Kits-Creadores-y-Habilidades)
+  - [Encantamientos](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Encantamientos-Custom)
+  - [Clanes](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Clanes)
+  - [AH, Coinflip y Bounties](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/AH-Coinflip-y-Bounties)
+  - [AFK, cofres y launchpads](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/AFK-Cofres-y-Launchpads)
 - **Guía de administración**
-  - [[Permisos]]
-  - [[Minas]]
-  - [[KOTH-y-DTC|KOTH y DTC]]
-  - [[Eventos-Globales|Eventos globales]]
-  - [[Configuracion|Configuración]]
+  - [Permisos](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Permisos)
+  - [Minas](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Minas)
+  - [KOTH y DTC](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/KOTH-y-DTC)
+  - [Eventos globales](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Eventos-Globales)
+  - [Configuración](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Configuracion)
 - **Referencia**
-  - [[Placeholders|Placeholders del FullPvP]]
-  - [[Scoreboard-y-Placeholders|Scoreboard y placeholders]]
-  - [[Placeholders-de-Leaderboards|Leaderboards]]
-  - [[Solucion-de-Problemas|Solución de problemas]]
+  - [Placeholders del FullPvP](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Placeholders)
+  - [Scoreboard y placeholders](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Scoreboard-y-Placeholders)
+  - [Leaderboards](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Placeholders-de-Leaderboards)
+  - [Solución de problemas](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Solucion-de-Problemas)
 - **Guías especializadas**
-  - [[Kill-Effects|Efectos de asesinato]]
-  - [[Gestion-de-Clanes|Gestión de clanes]]
-  - [[Menu-de-Bounty|Menú de Bounty]]
-  - [[Loot-de-Muerte|Loot de muerte]]
-  - [[Sets-de-Armadura|Sets de armadura]]
+  - [Efectos de asesinato](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Kill-Effects)
+  - [Gestión de clanes](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Gestion-de-Clanes)
+  - [Menú de Bounty](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Menu-de-Bounty)
+  - [Loot de muerte](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Loot-de-Muerte)
+  - [Sets de armadura](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Sets-de-Armadura)
 

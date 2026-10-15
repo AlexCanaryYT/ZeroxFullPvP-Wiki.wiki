@@ -1,6 +1,6 @@
 # Estadísticas y administración de clanes
 
-Esta página amplía la sección [[Clanes]]. Los comandos de administración requieren `zerox.fullpvp.admin`.
+Esta página amplía la sección [Clanes](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Clanes). Los comandos de administración requieren `zerox.fullpvp.admin`.
 
 ## Estadísticas del clan
 
@@ -33,7 +33,7 @@ Requieren PlaceholderAPI. Para consultar al jugador que ejecuta el placeholder:
 | `%zeroxfullpvp_clan_levels%` | Suma de niveles de sus miembros. |
 | `%zeroxfullpvp_clan_level_average%` | Nivel medio de sus miembros. |
 
-Para tops consulta [[Placeholders-de-Leaderboards|Placeholders de leaderboards]].
+Para tops consulta [Placeholders de leaderboards](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Placeholders-de-Leaderboards).
 
 ## Herramientas de staff
 

@@ -12,7 +12,7 @@ Los encantamientos custom conviven con los vanilla y se aplican con libros. `/en
 | Herramientas/minas | Excavador, Corte Cuádruple, Fortuna de Mina, Fortuna de Dinero y AutoPickup. |
 | Set completo de armadura | Velocidad y Fuerza. |
 
-Los encantamientos con probabilidad se activan según el porcentaje configurado; no funcionan en cada golpe o bloque. La mayoría tiene dos niveles, con una probabilidad/efecto distinto por nivel. **Velocidad** y **Fuerza** son excepciones: se activan solo al llevar las cuatro piezas de armadura con el mismo enchant y nivel. Consulta [[Sets-de-Armadura|Sets de armadura: Velocidad y Fuerza]].
+Los encantamientos con probabilidad se activan según el porcentaje configurado; no funcionan en cada golpe o bloque. La mayoría tiene dos niveles, con una probabilidad/efecto distinto por nivel. **Velocidad** y **Fuerza** son excepciones: se activan solo al llevar las cuatro piezas de armadura con el mismo enchant y nivel. Consulta [Sets de armadura: Velocidad y Fuerza](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Sets-de-Armadura).
 
 Los efectos de combate respetan las zonas donde el PvP está permitido y las protecciones de clan/alianza. Los encantamientos de minería solo funcionan bajo las reglas de mina y para bloques válidos de su paleta. Fortuna de Mina duplica por probabilidad el drop; Fortuna de Dinero duplica por probabilidad la ganancia en minas monetarias; AutoPickup intenta colocar el drop real en el inventario y, si no cabe, lo deja caer como de costumbre.
 

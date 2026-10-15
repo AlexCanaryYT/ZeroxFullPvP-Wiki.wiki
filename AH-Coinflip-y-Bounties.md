@@ -12,7 +12,7 @@ El número de anuncios base, duración, materiales bloqueados y prefijo de permi
 
 ## Bounties
 
-`/bounty` muestra objetivos con recompensa; se puede aportar desde la cabeza del jugador. No se permite aportarse a uno mismo, al clan ni a aliados. Solo se cobra cuando otro jugador válido elimina al objetivo. Hay recompensas automáticas por hitos de killstreak y manuales; staff puede pausar cada sistema y retirar bounties incluso de jugadores offline. El detalle está en [[Menu-de-Bounty|Menú de Bounty]].
+`/bounty` muestra objetivos con recompensa; se puede aportar desde la cabeza del jugador. No se permite aportarse a uno mismo, al clan ni a aliados. Solo se cobra cuando otro jugador válido elimina al objetivo. Hay recompensas automáticas por hitos de killstreak y manuales; staff puede pausar cada sistema y retirar bounties incluso de jugadores offline. El detalle está en [Menú de Bounty](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Menu-de-Bounty).
 
 
 

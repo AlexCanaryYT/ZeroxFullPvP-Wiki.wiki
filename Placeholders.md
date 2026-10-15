@@ -87,10 +87,10 @@ Para mostrar la posición del jugador que está viendo el texto:
 
 Tipos disponibles: `kills`, `deaths`, `money`, `level`, `playtime`, `clan_kills` y `clan_koths`. La expansión no ofrece posición personal de killstreak. El placeholder especial `%zeroxleaderboards_kills_top3%` solo devuelve el formato configurado para quienes están entre los tres primeros de kills; para los demás devuelve vacío. Su formato se ajusta en `leaderboard-placeholders.kills` de `config.yml`.
 
-La guía detallada, con tablas de ejemplos, está en [[Placeholders-de-Leaderboards|Placeholders de leaderboards]].
+La guía detallada, con tablas de ejemplos, está en [Placeholders de leaderboards](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Placeholders-de-Leaderboards).
 
 ## Scoreboard del propio plugin
 
 La scoreboard interna también admite tokens MiniMessage como `<player>`, `<player_name>`, `<online>`, `<kills>`, `<deaths>`, `<kdr>`, `<streak>`, `<highest_streak>`, `<level>`, `<progress>`, `<channel>`, `<clan>`, `<server>`, `<date>`, `<koth>`/`<koth_name>`, `<koth_capper>`, `<koth_progress>`, `<events_active>`, `<event_upcoming_name>` y `<event_upcoming_time>`.
 
-También puede resolver PlaceholderAPI si está instalada. Las líneas condicionales `{if-event-active}` y `{if-event-upcoming}` se documentan en [[Scoreboard-y-Placeholders|Scoreboard y nametags]]. No confundas los tokens `<...>` de la scoreboard interna con placeholders `%...%` que puedes poner en cualquier plugin compatible con PlaceholderAPI.
+También puede resolver PlaceholderAPI si está instalada. Las líneas condicionales `{if-event-active}` y `{if-event-upcoming}` se documentan en [Scoreboard y nametags](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Scoreboard-y-Placeholders). No confundas los tokens `<...>` de la scoreboard interna con placeholders `%...%` que puedes poner en cualquier plugin compatible con PlaceholderAPI.

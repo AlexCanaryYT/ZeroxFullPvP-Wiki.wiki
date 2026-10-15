@@ -6,30 +6,30 @@ Guía en español para jugadores, rangos y administración. Esta documentación 
 
 ## Empieza aquí
 
-- [[Primeros-Pasos|Primeros pasos]] — sistemas principales y comandos para empezar.
-- [[Permisos|Permisos por grupos]] — permisos de jugadores, rangos y staff.
-- [[Estadisticas-y-Economia|Estadísticas y economía]] — niveles, estadísticas y saldo FullPvP.
-- [[Combate-y-Regiones|Combate y regiones]] — combate, muerte, protecciones y mapa jugable.
+- [Primeros pasos](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Primeros-Pasos) — sistemas principales y comandos para empezar.
+- [Permisos por grupos](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Permisos) — permisos de jugadores, rangos y staff.
+- [Estadísticas y economía](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Estadisticas-y-Economia) — niveles, estadísticas y saldo FullPvP.
+- [Combate y regiones](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Combate-y-Regiones) — combate, muerte, protecciones y mapa jugable.
 
 ## Sistemas del servidor
 
-- [[Minas|Minas]] · [[KOTH-y-DTC|KOTH y DTC]] · [[Eventos-Globales|Eventos globales]]
-- [[Kits-Creadores-y-Habilidades|Kits, creadores y habilidades]] · [[Encantamientos-Custom|Encantamientos custom]] · [[Kill-Effects|Efectos de asesinato]]
-- [[Clanes|Clanes]] · [[AH-Coinflip-y-Bounties|AH, Coinflip y Bounties]]
-- [[AFK-Cofres-y-Launchpads|Zonas AFK, cofres y launchpads]]
+- [Minas](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Minas) · [KOTH y DTC](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/KOTH-y-DTC) · [Eventos globales](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Eventos-Globales)
+- [Kits, creadores y habilidades](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Kits-Creadores-y-Habilidades) · [Encantamientos custom](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Encantamientos-Custom) · [Efectos de asesinato](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Kill-Effects)
+- [Clanes](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Clanes) · [AH, Coinflip y Bounties](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/AH-Coinflip-y-Bounties)
+- [Zonas AFK, cofres y launchpads](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/AFK-Cofres-y-Launchpads)
 
 ## Configuración y diagnóstico
 
-- [[Placeholders|Placeholders del FullPvP]] — estadísticas, clanes, minas, eventos y tops.
-- [[Scoreboard-y-Placeholders|Scoreboard y placeholders]] · [[Placeholders-de-Leaderboards|Placeholders de leaderboards]]
-- [[Configuracion|Archivos de configuración]] · [[Permisos|Permisos por grupos]] · [[Solucion-de-Problemas|Solución de problemas]]
+- [Placeholders del FullPvP](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Placeholders) — estadísticas, clanes, minas, eventos y tops.
+- [Scoreboard y placeholders](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Scoreboard-y-Placeholders) · [Placeholders de leaderboards](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Placeholders-de-Leaderboards)
+- [Archivos de configuración](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Configuracion) · [Permisos por grupos](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Permisos) · [Solución de problemas](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Solucion-de-Problemas)
 
 ## Guías especializadas
 
-- [[Gestion-de-Clanes|Estadísticas, placeholders y administración de clanes]]
-- [[Menu-de-Bounty|Menú de Bounty]]
-- [[Loot-de-Muerte|Reserva y protección del loot de muerte]]
-- [[Sets-de-Armadura|Sets de armadura: Velocidad y Fuerza]]
+- [Estadísticas, placeholders y administración de clanes](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Gestion-de-Clanes)
+- [Menú de Bounty](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Menu-de-Bounty)
+- [Reserva y protección del loot de muerte](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Loot-de-Muerte)
+- [Sets de armadura: Velocidad y Fuerza](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Sets-de-Armadura)
 
 ## Importante
 

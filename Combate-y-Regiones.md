@@ -4,7 +4,7 @@ El tiempo de combate se define en `combat.duration`. Durante el combate se bloqu
 
 Desconectarse con una etiqueta de combate provoca una muerte normal y aplica el flujo de muerte y atribución al oponente cuando existe. La pérdida del inventario depende del mundo o de las zonas configuradas para drops. Las regiones con PvP protegido bloquean daño; el flag `invincible` evita daño y pérdida de hambre. Elytras pueden retirarse y quedar bloqueadas mientras dure el combate según `gameplay.elytra-hit-swap`.
 
-El loot de una muerte con killer puede reservarse para el asesino durante unos segundos. Durante la reserva otros jugadores y tolvas no lo recogen; luego vuelve a estar disponible. Sus opciones de duración y drops compactos están en `combat.death-loot`. Más detalles en [[Loot-de-Muerte|Reserva y protección del loot]].
+El loot de una muerte con killer puede reservarse para el asesino durante unos segundos. Durante la reserva otros jugadores y tolvas no lo recogen; luego vuelve a estar disponible. Sus opciones de duración y drops compactos están en `combat.death-loot`. Más detalles en [Reserva y protección del loot](https://github.com/AlexCanaryYT/ZeroxFullPvP-Wiki/wiki/Loot-de-Muerte).
 
 ## Regiones y mapa jugable
 
